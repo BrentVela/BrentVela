@@ -37,3 +37,5 @@ Current interests include:
 ## Contact
 
 - GitHub: [@BrentVela](https://github.com/BrentVela)
+
+<!-- profile-refresh -->
